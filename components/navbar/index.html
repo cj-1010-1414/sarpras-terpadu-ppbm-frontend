@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sarpras-terpadu-ppbm-frontend</title>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div>
+      <!-- NAVBAR -->
+      <div class="navbar bg-base-100 shadow-sm px-5 py-4">
+        <div class="navbar-start">
+          <a href="#" class="btn btn-circle btn-ghost">
+            <img src="src/assets/logo-ppbm.png" />
+          </a>
+        </div>
+
+        <div class="btn btn-ghost text-xl">SARPRAS</div>
+
+        <div class="navbar-end">
+          <label for="drawer-notification" class="btn btn-ghost btn-circle">
+            <div class="indicator">
+              <svg
+                aria-label="Notifications"
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                />
+              </svg>
+              <span class="badge badge-xs badge-primary indicator-item"></span>
+            </div>
+          </label>
+          <label
+            for="drawer-menu"
+            class="drawer-button btn btn-circle btn-ghost"
+          >
+            <svg
+              aria-label="More"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              class="inline-block h-5 w-5 stroke-current"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"
+              ></path>
+            </svg>
+          </label>
+        </div>
+      </div>
+
+      <!-- MENU DRAWER -->
+      <div class="drawer drawer-end">
+        <input id="drawer-menu" type="checkbox" class="drawer-toggle" />
+        <div class="drawer-content">
+          <!-- Page content here -->
+        </div>
+        <div class="drawer-side">
+          <label
+            for="drawer-menu"
+            aria-label="close sidebar"
+            class="drawer-overlay"
+          ></label>
+          <div class="bg-base-200 min-h-full w-80 p-4">
+            <!-- Sidebar content here -->
+            <div class="flex gap-4">
+              <div>
+                <img class="size-12 rounded-box" src="src/assets/atok.jpeg" />
+              </div>
+              <div class="flex flex-col justify-between">
+                <div>Atok Fakhrudin</div>
+                <div><a href="#">Logout</a></div>
+              </div>
+            </div>
+
+            <ul class="menu">
+              <li><a>Ruang & Fasilitas</a></li>
+              <li><a>Peralatan</a></li>
+              <li><a>Item Non-Alat</a></li>
+              <li><a>Program Kerja dan Kegiatan</a></li>
+              <li><a>Tugas dan Sub-bidang</a></li>
+              <li><a>Struktur Kepengurusan</a></li>
+              <li><a>Lapor, Kritik, dan Saran</a></li>
+              <li><a>Tentang Situs Ini</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- NOTIFICATION DRAWER -->
+      <div class="drawer drawer-end">
+        <input id="drawer-notification" type="checkbox" class="drawer-toggle" />
+        <div class="drawer-content">
+          <!-- Page content here -->
+        </div>
+        <div class="drawer-side">
+          <label
+            for="drawer-notification"
+            aria-label="close sidebar"
+            class="drawer-overlay"
+          ></label>
+          <ul class="menu bg-base-200 min-h-full w-80 p-4">
+            <!-- Sidebar content here -->
+            <li>Notifikasi 1</li>
+            <li>Notifikasi 2</li>
+            <li>Notifikasi 3</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

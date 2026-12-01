@@ -1,9 +1,15 @@
+import { resolve } from "node:path";
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [tailwindcss()],
+
+  input: {
+    main: resolve(import.meta.dirname, "index.html"),
+    navbar: resolve(import.meta.dirname, "components/navbar/index.html"),
+  },
 
   devtools: {
     // Remove this `apply` property to enable devtools for build as well

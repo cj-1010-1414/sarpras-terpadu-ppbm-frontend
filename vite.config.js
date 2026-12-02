@@ -8,6 +8,11 @@ export default defineConfig({
 
   input: {
     main: resolve(import.meta.dirname, "index.html"),
+
+    // pages
+    home: resolve(import.meta.dirname, "pages/home/index.html"),
+
+    // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),
   },
 

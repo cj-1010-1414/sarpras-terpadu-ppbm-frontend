@@ -14,6 +14,7 @@ export default defineConfig({
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),
+    footer: resolve(import.meta.dirname, "components/footer/index.html"),
   },
 
   devtools: {

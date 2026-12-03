@@ -11,6 +11,9 @@ export default defineConfig({
 
     // pages
     home: resolve(import.meta.dirname, "pages/home/index.html"),
+    ruangArea: resolve(import.meta.dirname, "pages/ruang-area/index.html"),
+    peralatan: resolve(import.meta.dirname, "pages/peralatan/index.html"),
+    perlengkapan: resolve(import.meta.dirname, "pages/perlengkapan/index.html"),
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),

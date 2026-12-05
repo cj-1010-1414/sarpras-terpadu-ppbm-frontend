@@ -20,7 +20,7 @@ export default defineConfig({
     ),
     strukturKepengurusan: resolve(
       import.meta.dirname,
-      "pages/strukturKepengurusan/index.html",
+      "pages/struktur-kepengurusan/index.html",
     ),
 
     // components

@@ -14,14 +14,19 @@ export default defineConfig({
     ruangArea: resolve(import.meta.dirname, "pages/ruang-area/index.html"),
     peralatan: resolve(import.meta.dirname, "pages/peralatan/index.html"),
     perlengkapan: resolve(import.meta.dirname, "pages/perlengkapan/index.html"),
+    prokerKegiatan: resolve(
+      import.meta.dirname,
+      "pages/proker-kegiatan/index.html",
+    ),
+    strukturKepengurusan: resolve(
+      import.meta.dirname,
+      "pages/strukturKepengurusan/index.html",
+    ),
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),
     footer: resolve(import.meta.dirname, "components/footer/index.html"),
   },
 
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: "serve",
-  },
+  devtools: false,
 });

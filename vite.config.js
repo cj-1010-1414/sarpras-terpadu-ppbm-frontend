@@ -26,6 +26,7 @@ export default defineConfig({
       import.meta.dirname,
       "pages/lapor-kritik-saran/index.html",
     ),
+    tentang: resolve(import.meta.dirname, "pages/tentang/index.html"),
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),

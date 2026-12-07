@@ -22,6 +22,10 @@ export default defineConfig({
       import.meta.dirname,
       "pages/struktur-kepengurusan/index.html",
     ),
+    laporKritikSaran: resolve(
+      import.meta.dirname,
+      "pages/lapor-kritik-saran/index.html",
+    ),
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),

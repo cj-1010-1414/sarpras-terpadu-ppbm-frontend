@@ -8,9 +8,9 @@
     <link href="/src/style.css" rel="stylesheet" />
   </head>
   <body>
-    <div class="p-8">
-      <h1>Lapor, Kritik, dan Saran</h1>
-      <div>
+    <div class="p-8 flex flex-col gap-10">
+      <h1 class="text-2xl">Lapor, Kritik, dan Saran</h1>
+      <div class="flex flex-col gap-2">
         <p>Assalaamualaikum Warohmatullohi Wabarokatuh</p>
         <p>
           Dalam mengemban amanah dari guru, kami hanya bisa mengusahakan semampu
@@ -32,10 +32,67 @@
         </p>
         <p>Wassalaamualaikum Warohmatullohi Wabarokatuh</p>
       </div>
-      <div>
-        <h2>Formuli pelaporan, kritik, dan saran</h2>
-        <form></form>
+
+      <div class="flex flex-col gap-4">
+        <h2 class="text-xl">Formulir pelaporan, kritik, dan saran</h2>
+        <form class="max-w-md space-y-4">
+          <!-- 1. Primary Select Field -->
+          <div class="form-control w-full space-y-2">
+            <label class="label" for="category">
+              <span class="label-text">Jenis</span>
+            </label>
+            <select
+              id="category"
+              name="category"
+              class="select select-bordered w-full"
+              required
+            >
+              <option value="" disabled selected>Pilih jenis</option>
+              <option value="report">Lapor</option>
+              <option value="feedback">Kritik & Saran</option>
+            </select>
+          </div>
+
+          <!-- Conditional Select Field (shown when value="report") -->
+          <div
+            id="report-reason-group"
+            class="form-control w-full hidden space-y-2"
+          >
+            <label class="label" for="report-reason">
+              <span class="label-text">Jenis laporan</span>
+            </label>
+            <select
+              id="report-reason"
+              name="report_reason"
+              class="select select-bordered w-full"
+              disabled
+            >
+              <option value="" disabled selected>Pilih jenis laporan</option>
+              <option value="kerusakan">Kerusakan fasilitas</option>
+              <option value="kelistrikan">Kelistrikan</option>
+              <option value="pengairan">Kran & Pengairan</option>
+            </select>
+          </div>
+
+          <!-- 2. Textarea Field -->
+          <div class="form-control w-full space-y-2">
+            <label class="label" for="details">
+              <span class="label-text">Deskripsi</span>
+            </label>
+            <textarea
+              id="details"
+              name="details"
+              class="textarea textarea-bordered h-28 w-full"
+              placeholder="Tuliskan detail .."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-full">Submit</button>
+        </form>
       </div>
     </div>
+
+    <script type="module" src="./lapor-kritik-saran.js"></script>
   </body>
 </html>

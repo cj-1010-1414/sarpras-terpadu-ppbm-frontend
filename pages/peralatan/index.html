@@ -46,6 +46,296 @@
           </div>
         </div>
       </div>
+
+      <div class="min-h-screen bg-base-100 text-base-content">
+        <!-- Masonry Picture Grid: 2 cols (mobile), 3 (md), 4 (lg), 5 (xl) -->
+        <div class="columns-2 gap-4 md:columns-3 lg:columns-4 xl:columns-5">
+          <!-- Grid Item 1 (Portrait) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1015/600/850"
+            data-title="River Valley"
+            data-category="Landscape"
+            data-id="IMG-1015"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1015/600/850"
+              alt="River Valley"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+
+          <!-- Grid Item 2 (Square) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1025/600/600"
+            data-title="Wrapped Pug"
+            data-category="Animals"
+            data-id="IMG-1025"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1025/600/600"
+              alt="Wrapped Pug"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+
+          <!-- Grid Item 3 (Landscape) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1035/600/450"
+            data-title="Waterfall Mist"
+            data-category="Nature"
+            data-id="IMG-1035"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1035/600/450"
+              alt="Waterfall Mist"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+
+          <!-- Grid Item 4 (Tall Portrait) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1040/600/900"
+            data-title="Hilltop Castle"
+            data-category="Architecture"
+            data-id="IMG-1040"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1040/600/900"
+              alt="Hilltop Castle"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+
+          <!-- Grid Item 5 (Standard Portrait) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1062/600/750"
+            data-title="Blanket Nap"
+            data-category="Animals"
+            data-id="IMG-1062"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1062/600/750"
+              alt="Blanket Nap"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+
+          <!-- Grid Item 6 (Landscape) -->
+          <a
+            href="#preview-modal"
+            onclick="openPreviewModal(event, this)"
+            data-img="https://picsum.photos/id/1069/600/420"
+            data-title="Orange Jellyfish"
+            data-category="Marine"
+            data-id="IMG-1069"
+            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+          >
+            <img
+              src="https://picsum.photos/id/1069/600/420"
+              alt="Orange Jellyfish"
+              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          </a>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <!-- py-10 pada outer class, plus max-h-full untuk membuat spacing pada modal -->
+      <dialog id="preview_modal" class="modal py-10">
+        <div
+          class="modal-box max-h-full max-w-lg border border-base-300 bg-base-100 text-base-content shadow-none"
+        >
+          <!-- Close Button -->
+          <form method="dialog">
+            <button
+              class="btn btn-sm btn-circle btn-ghost absolute top-3 right-3 shadow-none"
+              aria-label="Close modal"
+            >
+              ✕
+            </button>
+          </form>
+
+          <!-- Section 1: Description & 2-Col, 4-Row Table -->
+          <section class="mb-6">
+            <h3 class="mb-3 text-lg font-bold tracking-tight">Description</h3>
+            <div class="overflow-hidden rounded-box border border-base-300">
+              <table class="table w-full text-sm">
+                <tbody>
+                  <!-- Row 1: Merged 2 columns, zero padding, full-bleed object-cover image -->
+                  <tr class="border-b border-base-300">
+                    <td colspan="2" class="p-0">
+                      <img
+                        id="modal-img"
+                        src="https://picsum.photos/id/1015/600/850"
+                        alt="Selected preview"
+                        class="block h-64 w-full object-cover"
+                      />
+                    </td>
+                  </tr>
+                  <!-- Row 2 -->
+                  <tr class="border-b border-base-300">
+                    <th
+                      class="w-1/3 bg-base-200 font-medium text-base-content/70"
+                    >
+                      Title
+                    </th>
+                    <td id="modal-title">River Valley</td>
+                  </tr>
+                  <!-- Row 3 -->
+                  <tr class="border-b border-base-300">
+                    <th class="bg-base-200 font-medium text-base-content/70">
+                      Category
+                    </th>
+                    <td id="modal-category">Landscape</td>
+                  </tr>
+                  <!-- Row 4 -->
+                  <tr>
+                    <th class="bg-base-200 font-medium text-base-content/70">
+                      Reference ID
+                    </th>
+                    <td id="modal-id" class="font-mono text-xs">IMG-1015</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="divider my-4"></div>
+
+          <!-- Section 2: Report & 3-Field Form -->
+          <section>
+            <h3 class="mb-3 text-lg font-bold tracking-tight">Report</h3>
+            <form action="/report" method="POST" class="space-y-3">
+              <!-- Field 1: Locked Dropdown + Hidden Input -->
+              <fieldset class="fieldset">
+                <legend class="fieldset-legend text-xs font-semibold">
+                  Item ID
+                </legend>
+                <select
+                  id="report-id-select"
+                  class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
+                  disabled
+                >
+                  <option id="report-id-option" value="IMG-1015" selected>
+                    IMG-1015
+                  </option>
+                </select>
+                <input
+                  type="hidden"
+                  id="report-id-hidden"
+                  name="item_id"
+                  value="IMG-1015"
+                />
+              </fieldset>
+
+              <!-- Field 2: Locked Dropdown + Hidden Input -->
+              <fieldset class="fieldset">
+                <legend class="fieldset-legend text-xs font-semibold">
+                  Category
+                </legend>
+                <select
+                  id="report-category-select"
+                  class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
+                  disabled
+                >
+                  <option
+                    id="report-category-option"
+                    value="Landscape"
+                    selected
+                  >
+                    Landscape
+                  </option>
+                </select>
+                <input
+                  type="hidden"
+                  id="report-category-hidden"
+                  name="category"
+                  value="Landscape"
+                />
+              </fieldset>
+
+              <!-- Field 3: Textarea -->
+              <fieldset class="fieldset">
+                <legend class="fieldset-legend text-xs font-semibold">
+                  Details
+                </legend>
+                <textarea
+                  name="details"
+                  rows="3"
+                  class="textarea textarea-bordered w-full"
+                  placeholder="Describe the issue with this item..."
+                  required
+                ></textarea>
+              </fieldset>
+
+              <div class="pt-2">
+                <button
+                  type="submit"
+                  class="btn btn-neutral w-full shadow-none"
+                >
+                  Submit Report
+                </button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <!-- Clicking outside closes the modal -->
+        <form method="dialog" class="modal-backdrop">
+          <button>close</button>
+        </form>
+      </dialog>
+
+      <script>
+        function openPreviewModal(event, anchor) {
+          event.preventDefault();
+
+          const { img, title, category, id } = anchor.dataset;
+
+          // Populate Description table
+          document.getElementById("modal-img").src = img;
+          document.getElementById("modal-img").alt = title;
+          document.getElementById("modal-title").textContent = title;
+          document.getElementById("modal-category").textContent = category;
+          document.getElementById("modal-id").textContent = id;
+
+          // Populate locked dropdowns and matching hidden inputs
+          const idOption = document.getElementById("report-id-option");
+          idOption.value = id;
+          idOption.textContent = id;
+          document.getElementById("report-id-hidden").value = id;
+
+          const categoryOption = document.getElementById(
+            "report-category-option",
+          );
+          categoryOption.value = category;
+          categoryOption.textContent = category;
+          document.getElementById("report-category-hidden").value = category;
+
+          document.getElementById("preview_modal").showModal();
+        }
+      </script>
     </div>
   </body>
 </html>

@@ -10,7 +10,7 @@
   <body>
     <div class="p-8 space-y-10">
       <h1 class="text-2xl font-bold">MCK Utara</h1>
-      <div class="space-y-5">
+      <div class="space-y-6">
         <div class="space-y-3">
           <h2 class="text-lg font-bold">Deskripsi</h2>
           <div
@@ -123,6 +123,7 @@
             </div>
           </div>
         </div>
+
         <div class="space-y-3">
           <h2 class="text-lg font-bold">Daftar Perlengkapan</h2>
           <div class="space-y-3">
@@ -249,6 +250,52 @@
               </table>
             </div>
           </div>
+        </div>
+
+        <div class="space-y-3">
+          <h2 class="text-lg font-bold">Lapor</h2>
+          <form class="w-full max-w-md space-y-1">
+            <!-- Field 1: Locked Select -->
+            <fieldset class="fieldset">
+              <legend class="fieldset-legend">Jenis</legend>
+              <select
+                class="select w-full"
+                disabled
+                aria-label="Context Field 1"
+              >
+                <option value="locked-value-1" selected>Kerusakan</option>
+              </select>
+              <input type="hidden" name="field_1" value="locked-value-1" />
+            </fieldset>
+
+            <!-- Field 2: Locked Select -->
+            <fieldset class="fieldset">
+              <legend class="fieldset-legend">Tempat</legend>
+              <select
+                class="select w-full"
+                disabled
+                aria-label="Context Field 2"
+              >
+                <option value="locked-value-2" selected>MCK Utara</option>
+              </select>
+              <input type="hidden" name="field_2" value="locked-value-2" />
+            </fieldset>
+
+            <!-- Field 3: Textarea -->
+            <fieldset class="fieldset">
+              <legend class="fieldset-legend">Deskripsi</legend>
+              <textarea
+                name="details"
+                class="textarea h-28 w-full"
+                placeholder="Penjelasan rinci..."
+                required
+              ></textarea>
+            </fieldset>
+
+            <button type="submit" class="btn btn-neutral shadow-none w-full">
+              Submit
+            </button>
+          </form>
         </div>
       </div>
     </div>

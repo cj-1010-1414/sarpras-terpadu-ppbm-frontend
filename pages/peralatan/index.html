@@ -8,45 +8,14 @@
     <link href="/src/style.css" rel="stylesheet" />
   </head>
   <body>
-    <div class="p-8">
-      <div class="grid grid-cols-1 gap-4">
-        <div class="flex gap-4">
-          <img
-            src="/src/assets/pages/peralatan/arit/1.jpg"
-            alt="Image 1"
-            class="h-24 w-24 shrink-0 rounded-lg object-cover"
-          />
-          <div class="flex flex-col gap-2">
-            <h3 class="font-semibold">Arit</h3>
-            <p class="text-sm text-gray-500 underline">Lebih banyak ..</p>
-          </div>
-        </div>
-
-        <div class="flex gap-4">
-          <img
-            src="/src/assets/pages/peralatan/cangkul/1.jpg"
-            alt="Image 2"
-            class="h-24 w-24 shrink-0 rounded-lg object-cover"
-          />
-          <div class="flex flex-col gap-2">
-            <h3 class="font-semibold">Cangkul</h3>
-            <p class="text-sm text-gray-500 underline">Lebih banyak ..</p>
-          </div>
-        </div>
-
-        <div class="flex gap-4">
-          <img
-            src="/src/assets/pages/peralatan/pemotong-rumput/1.jpg"
-            alt="Image 3"
-            class="h-24 w-24 shrink-0 rounded-lg object-cover"
-          />
-          <div class="flex flex-col gap-2">
-            <h3 class="font-semibold">Pemotong Rumput</h3>
-            <p class="text-sm text-gray-500 underline">Lebih banyak ..</p>
-          </div>
-        </div>
+    <div class="p-8 space-y-10">
+      <div class="space-y-4">
+        <h1 class="text-2xl">Peralatan & Perlengkapan</h1>
+        <p>
+          Informasi tentang semua peralatan dan perlengkapan yang ada di Pondok
+          Pesantren Baitul Mukhlasin Malang. Klik gambar untuk melihat detail.
+        </p>
       </div>
-
       <div class="min-h-screen bg-base-100 text-base-content">
         <!-- Masonry Picture Grid: 2 cols (mobile), 3 (md), 4 (lg), 5 (xl) -->
         <div class="columns-2 gap-4 md:columns-3 lg:columns-4 xl:columns-5">
@@ -54,14 +23,14 @@
           <a
             href="#preview-modal"
             onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1015/600/850"
+            data-img="/src/assets/pages/peralatan/arit/1.jpg"
             data-title="River Valley"
             data-category="Landscape"
             data-id="IMG-1015"
             class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
           >
             <img
-              src="https://picsum.photos/id/1015/600/850"
+              src="/src/assets/pages/peralatan/arit/1.jpg"
               alt="River Valley"
               class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
               loading="lazy"
@@ -72,14 +41,14 @@
           <a
             href="#preview-modal"
             onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1025/600/600"
+            data-img="/src/assets/pages/peralatan/cangkul/1.jpg"
             data-title="Wrapped Pug"
             data-category="Animals"
             data-id="IMG-1025"
             class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
           >
             <img
-              src="https://picsum.photos/id/1025/600/600"
+              src="/src/assets/pages/peralatan/cangkul/1.jpg"
               alt="Wrapped Pug"
               class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
               loading="lazy"
@@ -90,69 +59,15 @@
           <a
             href="#preview-modal"
             onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1035/600/450"
+            data-img="/src/assets/pages/peralatan/pemotong-rumput/1.jpg"
             data-title="Waterfall Mist"
             data-category="Nature"
             data-id="IMG-1035"
             class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
           >
             <img
-              src="https://picsum.photos/id/1035/600/450"
+              src="/src/assets/pages/peralatan/pemotong-rumput/1.jpg"
               alt="Waterfall Mist"
-              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-              loading="lazy"
-            />
-          </a>
-
-          <!-- Grid Item 4 (Tall Portrait) -->
-          <a
-            href="#preview-modal"
-            onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1040/600/900"
-            data-title="Hilltop Castle"
-            data-category="Architecture"
-            data-id="IMG-1040"
-            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
-          >
-            <img
-              src="https://picsum.photos/id/1040/600/900"
-              alt="Hilltop Castle"
-              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-              loading="lazy"
-            />
-          </a>
-
-          <!-- Grid Item 5 (Standard Portrait) -->
-          <a
-            href="#preview-modal"
-            onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1062/600/750"
-            data-title="Blanket Nap"
-            data-category="Animals"
-            data-id="IMG-1062"
-            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
-          >
-            <img
-              src="https://picsum.photos/id/1062/600/750"
-              alt="Blanket Nap"
-              class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-              loading="lazy"
-            />
-          </a>
-
-          <!-- Grid Item 6 (Landscape) -->
-          <a
-            href="#preview-modal"
-            onclick="openPreviewModal(event, this)"
-            data-img="https://picsum.photos/id/1069/600/420"
-            data-title="Orange Jellyfish"
-            data-category="Marine"
-            data-id="IMG-1069"
-            class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
-          >
-            <img
-              src="https://picsum.photos/id/1069/600/420"
-              alt="Orange Jellyfish"
               class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
               loading="lazy"
             />
@@ -179,7 +94,9 @@
           <!-- Section 1: Description & 2-Col, 4-Row Table -->
           <section class="mb-6">
             <h3 class="mb-3 text-lg font-bold tracking-tight">Description</h3>
-            <div class="overflow-hidden rounded-box border border-base-300">
+            <div
+              class="overflow-hidden rounded-box border border-base-300 shadow-none"
+            >
               <table class="table w-full text-sm">
                 <tbody>
                   <!-- Row 1: Merged 2 columns, zero padding, full-bleed object-cover image -->

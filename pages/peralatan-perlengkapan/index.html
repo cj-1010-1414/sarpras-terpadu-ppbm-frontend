@@ -16,7 +16,7 @@
           Pesantren Baitul Mukhlasin Malang. Klik gambar untuk melihat detail.
         </p>
       </div>
-      <div class="space-y-4">
+      <div class="space-y-4 daftar">
         <h2 class="text-lg font-bold">Daftar Peralatan</h2>
 
         <div class="bg-base-100 text-base-content">
@@ -25,7 +25,6 @@
             <!-- Grid Item 1 (Portrait) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/arit.jpg"
               data-name="Arit"
               data-category="Peralatan"
@@ -43,7 +42,6 @@
             <!-- Grid Item 2 (Square) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/cangkul.jpg"
               data-name="Cangkul"
               data-category="Peralatan"
@@ -61,7 +59,6 @@
             <!-- Grid Item 3 (Landscape) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/pemotong-rumput.jpg"
               data-name="Pemotong rumput"
               data-category="Peralatan"
@@ -78,7 +75,7 @@
           </div>
         </div>
       </div>
-      <div class="space-y-4">
+      <div class="space-y-4 daftar">
         <h2 class="text-lg font-bold">Daftar Perlengkapan</h2>
 
         <div class="bg-base-100 text-base-content">
@@ -87,7 +84,6 @@
             <!-- Grid Item 1 (Portrait) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/ember.jpg"
               data-name="Ember"
               data-category="Perlengkapan"
@@ -105,16 +101,15 @@
             <!-- Grid Item 2 (Square) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gayung.jpg"
               data-name="Gayung"
               data-category="Perlengkapan"
-              data-location="IMG-1025"
+              data-location="MCK Utara"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
               <img
                 src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gayung.jpg"
-                alt="Wrapped Pug"
+                alt="Gayung"
                 class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
                 loading="lazy"
               />
@@ -123,16 +118,15 @@
             <!-- Grid Item 3 (Landscape) -->
             <a
               href="#preview-modal"
-              onclick="openPreviewModal(event, this)"
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gerobak-dorong.jpg"
-              data-name="Waterfall Mist"
-              data-category="Nature"
-              data-location="IMG-1035"
+              data-name="Gerobak dorong"
+              data-category="Perlengkapan"
+              data-location="Gudang ndalem"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
               <img
                 src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gerobak-dorong.jpg"
-                alt="Waterfall Mist"
+                alt="Gerobak dorong"
                 class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
                 loading="lazy"
               />
@@ -159,7 +153,7 @@
 
           <!-- Section 1: Description & 2-Col, 4-Row Table -->
           <section class="mb-6">
-            <h3 class="mb-3 text-lg font-bold tracking-tight">Description</h3>
+            <h3 class="mb-3 text-lg font-bold tracking-tight">Detail</h3>
             <div
               class="overflow-hidden rounded-box border border-base-300 shadow-none"
             >
@@ -171,7 +165,7 @@
                       <img
                         id="modal-img"
                         src="https://picsum.photos/id/1015/600/850"
-                        alt="Selected preview"
+                        alt="preview"
                         class="block h-64 w-full object-cover"
                       />
                     </td>
@@ -197,7 +191,7 @@
                     <th class="bg-base-200 font-medium text-base-content/70">
                       Lokasi
                     </th>
-                    <td id="modal-id" class="font-mono text-xs">IMG-1015</td>
+                    <td id="modal-location">IMG-1015</td>
                   </tr>
                 </tbody>
               </table>
@@ -208,8 +202,10 @@
 
           <!-- Section 2: Report & 3-Field Form -->
           <section>
-            <h3 class="mb-3 text-lg font-bold tracking-tight">Report</h3>
-            <form action="/report" method="POST" class="space-y-3">
+            <h3 class="mb-3 text-lg font-bold tracking-tight">
+              Laporkan masalah/kerusakan
+            </h3>
+            <form action="/report" method="POST" class="space-y-1">
               <fieldset class="fieldset">
                 <legend class="fieldset-legend text-xs font-semibold">
                   Nama
@@ -225,8 +221,8 @@
                 </select>
                 <input
                   type="hidden"
-                  id="report-category-hidden"
-                  name="category"
+                  id="report-name-hidden"
+                  name="name"
                   value="Landscape"
                 />
               </fieldset>
@@ -261,18 +257,18 @@
                   Lokasi
                 </legend>
                 <select
-                  id="report-id-select"
+                  id="report-location-select"
                   class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
                   disabled
                 >
-                  <option id="report-id-option" value="IMG-1015" selected>
+                  <option id="report-location-option" value="IMG-1015" selected>
                     IMG-1015
                   </option>
                 </select>
                 <input
                   type="hidden"
-                  id="report-id-hidden"
-                  name="item_id"
+                  id="report-location-hidden"
+                  name="location"
                   value="IMG-1015"
                 />
               </fieldset>
@@ -286,7 +282,7 @@
                   name="details"
                   rows="3"
                   class="textarea textarea-bordered w-full"
-                  placeholder="Describe the issue with this item..."
+                  placeholder="Rincikan permasalahan dengan barang ini ..."
                   required
                 ></textarea>
               </fieldset>
@@ -309,35 +305,9 @@
         </form>
       </dialog>
 
-      <script>
-        function openPreviewModal(event, anchor) {
-          event.preventDefault();
-
-          const { img, name, category, location } = anchor.dataset;
-
-          // Populate Description table
-          document.getElementById("modal-img").src = img;
-          document.getElementById("modal-img").alt = name;
-          document.getElementById("modal-title").textContent = name;
-          document.getElementById("modal-category").textContent = category;
-          document.getElementById("modal-id").textContent = location;
-
-          // Populate locked dropdowns and matching hidden inputs
-          const locOption = document.getElementById("report-id-option");
-          locOption.value = location;
-          locOption.textContent = location;
-          document.getElementById("report-id-hidden").value = location;
-
-          const categoryOption = document.getElementById(
-            "report-category-option",
-          );
-          categoryOption.value = category;
-          categoryOption.textContent = category;
-          document.getElementById("report-category-hidden").value = category;
-
-          document.getElementById("preview_modal").showModal();
-        }
-      </script>
+      <script></script>
     </div>
+
+    <script type="module" src="./peralatan-perlengkapan.js"></script>
   </body>
 </html>

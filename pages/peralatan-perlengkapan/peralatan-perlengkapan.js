@@ -1,14 +1,21 @@
 function openPreviewModal(event) {
   event.preventDefault();
 
-  const { img, name, category, location } = this.dataset;
+  // condition berupa object dlm bentuk string
+  const { img, name, category, number, condition, location } = this.dataset;
 
   // Populate Description table
   document.getElementById("modal-img").src = img;
   document.getElementById("modal-img").alt = name;
-  document.getElementById("modal-title").textContent = name;
+  document.getElementById("modal-name").textContent = name;
   document.getElementById("modal-category").textContent = category;
+  document.getElementById("modal-number").textContent = number;
   document.getElementById("modal-location").textContent = location;
+
+  const { functional, broken } = JSON.parse(condition);
+  document.getElementById("modal-condition-functional").textContent =
+    functional;
+  document.getElementById("modal-condition-broken").textContent = broken;
 
   // Populate locked dropdowns and matching hidden inputs
   const nameOption = document.getElementById("report-name-option");

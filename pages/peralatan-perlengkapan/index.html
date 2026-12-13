@@ -28,6 +28,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/arit.jpg"
               data-name="Arit"
               data-category="Peralatan"
+              data-number="11"
+              data-condition='{ "functional": 11, "broken": 0 }'
               data-location="Gudang Ndalem"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -45,6 +47,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/cangkul.jpg"
               data-name="Cangkul"
               data-category="Peralatan"
+              data-number="10"
+              data-condition='{ "functional": 2, "broken": 8 }'
               data-location="Gudang Ndalem"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -62,6 +66,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/peralatan/pemotong-rumput.jpg"
               data-name="Pemotong rumput"
               data-category="Peralatan"
+              data-number="12"
+              data-condition='{ "functional": 12, "broken": 0 }'
               data-location="Gudang Ndalem"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -87,6 +93,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/ember.jpg"
               data-name="Ember"
               data-category="Perlengkapan"
+              data-number="7"
+              data-condition='{ "functional": 4, "broken": 3 }'
               data-location="MCK Utara"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -104,6 +112,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gayung.jpg"
               data-name="Gayung"
               data-category="Perlengkapan"
+              data-number="9"
+              data-condition='{ "functional": 8, "broken": 1 }'
               data-location="MCK Utara"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -121,6 +131,8 @@
               data-img="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gerobak-dorong.jpg"
               data-name="Gerobak dorong"
               data-category="Perlengkapan"
+              data-number="10"
+              data-condition='{ "functional": 10, "broken": 0 }'
               data-location="Gudang ndalem"
               class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
             >
@@ -177,16 +189,47 @@
                     >
                       Nama
                     </th>
-                    <td id="modal-title">River Valley</td>
+                    <td id="modal-name">-</td>
                   </tr>
                   <!-- Row 3 -->
                   <tr class="border-b border-base-300">
                     <th class="bg-base-200 font-medium text-base-content/70">
-                      Jumlah
+                      Kategori
                     </th>
-                    <td id="modal-category">Landscape</td>
+                    <td id="modal-category">-</td>
                   </tr>
                   <!-- Row 4 -->
+                  <tr class="border-b border-base-300">
+                    <th class="bg-base-200 font-medium text-base-content/70">
+                      Jumlah
+                    </th>
+                    <td id="modal-number">-</td>
+                  </tr>
+                  <!-- Row 5 -->
+                  <tr class="border-b border-base-300">
+                    <th class="bg-base-200 font-medium text-base-content/70">
+                      Kondisi
+                    </th>
+                    <td id="modal-condition">
+                      <ul class="space-y-1">
+                        <li>
+                          fungsional:
+                          <span
+                            id="modal-condition-functional"
+                            class="font-bold"
+                            >12</span
+                          >
+                        </li>
+                        <li>
+                          Rusak:
+                          <span id="modal-condition-broken" class="font-bold"
+                            >0</span
+                          >
+                        </li>
+                      </ul>
+                    </td>
+                  </tr>
+                  <!-- Row 6 -->
                   <tr>
                     <th class="bg-base-200 font-medium text-base-content/70">
                       Lokasi

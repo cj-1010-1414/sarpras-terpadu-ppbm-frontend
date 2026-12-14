@@ -11,6 +11,14 @@ export default defineConfig({
 
     // pages
     home: resolve(import.meta.dirname, "pages/home/index.html"),
+    blogKerjaBakti: resolve(
+      import.meta.dirname,
+      "pages/blog-kerja-bakti/index.html",
+    ),
+    laporanKebutuhanLapangan: resolve(
+      import.meta.dirname,
+      "pages/laporan-kebutuhan-lapangan/index.html",
+    ),
     ruangArea: resolve(import.meta.dirname, "pages/ruang-area/index.html"),
     peralatanPerlengkapan: resolve(
       import.meta.dirname,

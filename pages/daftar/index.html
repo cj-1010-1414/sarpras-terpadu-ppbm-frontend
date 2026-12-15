@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sarpras-terpadu-ppbm-frontend</title>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="p-8 space-y-10">
+      <div class="card w-full max-w-md bg-base-100 shadow-xl">
+        <div class="card-body">
+          <h2 class="card-title text-2xl font-bold mb-2">Register</h2>
+
+          <form class="space-y-4">
+            <!-- 1. Telephone Number (Indonesian +62) -->
+            <div>
+              <label
+                for="register-phone"
+                class="block text-sm font-medium mb-1"
+              >
+                Telephone Number
+              </label>
+              <label
+                class="input input-bordered flex items-center gap-2 w-full"
+              >
+                <span
+                  class="font-semibold text-base-content/70 select-none border-r border-base-300 pr-2"
+                >
+                  🇮🇩 +62
+                </span>
+                <input
+                  id="register-phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  autocomplete="tel-national"
+                  placeholder="812 3456 7890"
+                  class="grow"
+                  required
+                />
+              </label>
+            </div>
+
+            <!-- 2. Password -->
+            <div>
+              <label
+                for="register-password"
+                class="block text-sm font-medium mb-1"
+              >
+                Password
+              </label>
+              <input
+                id="register-password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+                placeholder="••••••••"
+                minlength="8"
+                class="input input-bordered w-full"
+                required
+              />
+            </div>
+
+            <!-- 3. Confirm Password -->
+            <div>
+              <label
+                for="register-confirm-password"
+                class="block text-sm font-medium mb-1"
+              >
+                Confirm Password
+              </label>
+              <input
+                id="register-confirm-password"
+                name="confirm_password"
+                type="password"
+                autocomplete="new-password"
+                placeholder="••••••••"
+                minlength="8"
+                class="input input-bordered w-full"
+                required
+              />
+            </div>
+
+            <div class="pt-2">
+              <button type="submit" class="btn btn-primary w-full">
+                Create Account
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -37,6 +37,12 @@ export default defineConfig({
       "pages/lapor-kritik-saran/index.html",
     ),
     tentang: resolve(import.meta.dirname, "pages/tentang/index.html"),
+    daftar: resolve(import.meta.dirname, "pages/daftar/index.html"),
+    masuk: resolve(import.meta.dirname, "pages/masuk/index.html"),
+    ubahPassword: resolve(
+      import.meta.dirname,
+      "pages/ubah-password/index.html",
+    ),
 
     // components
     navbar: resolve(import.meta.dirname, "components/navbar/index.html"),

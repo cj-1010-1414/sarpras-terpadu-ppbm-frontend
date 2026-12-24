@@ -1,27 +1,116 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" data-theme="ppbm-light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>sarpras-terpadu-ppbm-frontend</title>
+    <script type="module" src="/src/mode.js"></script>
     <link href="/src/style.css" rel="stylesheet" />
   </head>
-  <body>
-    <div class="p-8 space-y-10">
-      <div class="space-y-4">
-        <h1 class="text-2xl font-bold">Peralatan & Perlengkapan</h1>
-        <p>
-          Informasi tentang semua peralatan dan perlengkapan yang ada di Pondok
-          Pesantren Baitul Mukhlasin Malang. Klik gambar untuk melihat detail.
-        </p>
-      </div>
-      <div class="space-y-4 daftar">
-        <h2 class="text-lg font-bold">Daftar Peralatan</h2>
+  <body class="bg-base-100 text-base-content min-h-screen">
+    <main>
+      <!-- PAGE HEADER -->
+      <section class="bg-base-200/60 border-b border-base-300">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 space-y-4"
+        >
+          <div class="breadcrumbs text-xs sm:text-sm text-base-content/70 p-0">
+            <ul>
+              <li>
+                <a href="/pages/home/" class="link link-hover">Depan</a>
+              </li>
+              <li class="font-medium text-base-content">
+                Peralatan & Perlengkapan
+              </li>
+            </ul>
+          </div>
 
-        <div class="bg-base-100 text-base-content">
+          <div class="border-l-4 border-accent pl-4 space-y-2 max-w-3xl">
+            <h1
+              class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-base-content"
+            >
+              Peralatan & Perlengkapan
+            </h1>
+            <p
+              class="text-sm sm:text-base leading-relaxed text-base-content/75"
+            >
+              Informasi tentang semua peralatan dan perlengkapan yang ada di
+              Pondok Pesantren Baitul Mukhlasin Malang. Klik gambar untuk
+              melihat detail.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- INVENTORY CONTENT -->
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 space-y-10 lg:space-y-12"
+      >
+        <!-- Pencarian & Navigasi Cepat -->
+        <div
+          class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-base-300"
+        >
+          <form role="search" class="w-full sm:max-w-sm">
+            <label class="input w-full flex items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="size-4 opacity-60 shrink-0"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m21 21-4.35-4.35M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0Z"
+                />
+              </svg>
+              <input
+                type="search"
+                name="q"
+                placeholder="Cari barang atau lokasi..."
+                aria-label="Cari peralatan atau perlengkapan"
+                class="grow"
+              />
+            </label>
+          </form>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <a
+              href="#daftar-peralatan"
+              class="btn btn-xs sm:btn-sm btn-soft btn-primary"
+            >
+              Peralatan (3)
+            </a>
+            <a
+              href="#daftar-perlengkapan"
+              class="btn btn-xs sm:btn-sm btn-soft btn-secondary"
+            >
+              Perlengkapan (3)
+            </a>
+          </div>
+        </div>
+
+        <!-- DAFTAR PERALATAN -->
+        <section id="daftar-peralatan" class="space-y-5 daftar scroll-mt-24">
+          <div class="flex items-end justify-between gap-3">
+            <div class="border-l-4 border-primary pl-3">
+              <h2 class="text-lg sm:text-xl font-bold text-base-content">
+                Daftar Peralatan
+              </h2>
+            </div>
+            <span class="badge badge-soft badge-primary badge-sm shrink-0">
+              3 jenis
+            </span>
+          </div>
+
           <!-- Masonry Picture Grid: 2 cols (mobile), 3 (md), 4 (lg), 5 (xl) -->
-          <div class="columns-2 gap-4 md:columns-3 lg:columns-4 xl:columns-5">
+          <div
+            class="columns-2 gap-3 sm:gap-4 md:columns-3 lg:columns-4 xl:columns-5"
+          >
             <!-- Grid Item 1 (Portrait) -->
             <a
               href="#preview-modal"
@@ -31,14 +120,33 @@
               data-number="11"
               data-condition='{ "functional": 11, "broken": 0 }'
               data-location="Gudang Ndalem"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-primary/50 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-primary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/peralatan/arit.jpg"
-                alt="Arit"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/peralatan/arit.jpg"
+                  alt="Arit"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors truncate"
+                  >
+                    Arit
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    11
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  Gudang Ndalem
+                </p>
+              </div>
             </a>
 
             <!-- Grid Item 2 (Square) -->
@@ -50,14 +158,38 @@
               data-number="10"
               data-condition='{ "functional": 2, "broken": 8 }'
               data-location="Gudang Ndalem"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-primary/50 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-primary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/peralatan/cangkul.jpg"
-                alt="Cangkul"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/peralatan/cangkul.jpg"
+                  alt="Cangkul"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span
+                  class="badge badge-error badge-xs sm:badge-sm font-semibold shadow-xs absolute top-2 right-2"
+                >
+                  8 rusak
+                </span>
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors truncate"
+                  >
+                    Cangkul
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    10
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  Gudang Ndalem
+                </p>
+              </div>
             </a>
 
             <!-- Grid Item 3 (Landscape) -->
@@ -69,24 +201,57 @@
               data-number="12"
               data-condition='{ "functional": 12, "broken": 0 }'
               data-location="Gudang Ndalem"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-primary/50 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-primary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/peralatan/pemotong-rumput.jpg"
-                alt="Pemotong rumput"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/peralatan/pemotong-rumput.jpg"
+                  alt="Pemotong rumput"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors truncate"
+                  >
+                    Pemotong rumput
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    12
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  Gudang Ndalem
+                </p>
+              </div>
             </a>
           </div>
-        </div>
-      </div>
-      <div class="space-y-4 daftar">
-        <h2 class="text-lg font-bold">Daftar Perlengkapan</h2>
+        </section>
 
-        <div class="bg-base-100 text-base-content">
+        <!-- DAFTAR PERLENGKAPAN -->
+        <section
+          id="daftar-perlengkapan"
+          class="space-y-5 pt-8 border-t border-base-300 daftar scroll-mt-24"
+        >
+          <div class="flex items-end justify-between gap-3">
+            <div class="border-l-4 border-secondary pl-3">
+              <h2 class="text-lg sm:text-xl font-bold text-base-content">
+                Daftar Perlengkapan
+              </h2>
+            </div>
+            <span class="badge badge-soft badge-secondary badge-sm shrink-0">
+              3 jenis
+            </span>
+          </div>
+
           <!-- Masonry Picture Grid: 2 cols (mobile), 3 (md), 4 (lg), 5 (xl) -->
-          <div class="columns-2 gap-4 md:columns-3 lg:columns-4 xl:columns-5">
+          <div
+            class="columns-2 gap-3 sm:gap-4 md:columns-3 lg:columns-4 xl:columns-5"
+          >
             <!-- Grid Item 1 (Portrait) -->
             <a
               href="#preview-modal"
@@ -96,14 +261,38 @@
               data-number="7"
               data-condition='{ "functional": 4, "broken": 3 }'
               data-location="MCK Utara"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-secondary/60 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-secondary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/ember.jpg"
-                alt="Ember"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/ember.jpg"
+                  alt="Ember"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span
+                  class="badge badge-error badge-xs sm:badge-sm font-semibold shadow-xs absolute top-2 right-2"
+                >
+                  3 rusak
+                </span>
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-secondary transition-colors truncate"
+                  >
+                    Ember
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    7
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  MCK Utara
+                </p>
+              </div>
             </a>
 
             <!-- Grid Item 2 (Square) -->
@@ -115,14 +304,38 @@
               data-number="9"
               data-condition='{ "functional": 8, "broken": 1 }'
               data-location="MCK Utara"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-secondary/60 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-secondary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gayung.jpg"
-                alt="Gayung"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gayung.jpg"
+                  alt="Gayung"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span
+                  class="badge badge-error badge-xs sm:badge-sm font-semibold shadow-xs absolute top-2 right-2"
+                >
+                  1 rusak
+                </span>
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-secondary transition-colors truncate"
+                  >
+                    Gayung
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    9
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  MCK Utara
+                </p>
+              </div>
             </a>
 
             <!-- Grid Item 3 (Landscape) -->
@@ -134,222 +347,315 @@
               data-number="10"
               data-condition='{ "functional": 10, "broken": 0 }'
               data-location="Gudang ndalem"
-              class="group mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-200"
+              class="group mb-3 sm:mb-4 block break-inside-avoid overflow-hidden rounded-box border border-base-300 bg-base-100 shadow-xs hover:border-secondary/60 hover:shadow-md transition-all focus-visible:outline-2 focus-visible:outline-secondary"
             >
-              <img
-                src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gerobak-dorong.jpg"
-                alt="Gerobak dorong"
-                class="block h-auto w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
+              <div class="relative overflow-hidden bg-base-200">
+                <img
+                  src="/src/assets/pages/peralatan-perlengkapan/perlengkapan/gerobak-dorong.jpg"
+                  alt="Gerobak dorong"
+                  class="block h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-2.5 sm:p-3 space-y-1 border-t border-base-200">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="text-xs sm:text-sm font-bold text-base-content group-hover:text-secondary transition-colors truncate"
+                  >
+                    Gerobak dorong
+                  </span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs shrink-0"
+                  >
+                    10
+                  </span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-base-content/65 truncate">
+                  Gudang ndalem
+                </p>
+              </div>
             </a>
+          </div>
+        </section>
+
+        <!-- Related Link Callout -->
+        <div
+          class="rounded-box bg-base-200 border border-base-300 px-5 py-5 sm:px-7 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        >
+          <p class="text-sm sm:text-base text-base-content/80">
+            Ingin menelusuri daftar barang berdasarkan lokasi penyimpanan atau
+            ruangannya?
+          </p>
+          <a
+            href="/pages/ruang-area/"
+            class="btn btn-soft btn-primary btn-sm sm:btn-md self-start sm:self-auto shrink-0"
+          >
+            Ruang & Area
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- DETAIL & REPORT MODAL -->
+    <dialog id="preview_modal" class="modal p-3 sm:p-6">
+      <div
+        class="modal-box w-full max-w-4xl max-h-[90vh] p-0 flex flex-col overflow-hidden border border-base-300 bg-base-100 text-base-content shadow-xl"
+      >
+        <!-- Sticky Modal Header -->
+        <div
+          class="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-base-200 bg-base-100 shrink-0"
+        >
+          <div class="flex items-center gap-2.5 min-w-0">
+            <h3 class="text-base sm:text-lg font-bold tracking-tight truncate">
+              Detail
+            </h3>
+            <span
+              id="modal-header-category"
+              class="badge badge-soft badge-primary badge-sm shrink-0"
+            >
+              -
+            </span>
+          </div>
+          <form method="dialog">
+            <button
+              class="btn btn-sm btn-circle btn-ghost"
+              aria-label="Tutup modal"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="size-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M6 18 18 6M6 6l12 12"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Scrollable Body: Stacked (mobile) / 2-Column Split (md+) -->
+        <div class="overflow-y-auto p-5 sm:p-6">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8">
+            <!-- Left Column: Image + Detail Table -->
+            <section class="md:col-span-6 lg:col-span-5 space-y-4">
+              <div
+                class="overflow-hidden rounded-box border border-base-300 bg-base-200"
+              >
+                <img
+                  id="modal-img"
+                  src=""
+                  alt="Pratinjau barang"
+                  class="block w-full aspect-500/333 object-cover"
+                />
+              </div>
+
+              <div
+                class="overflow-hidden rounded-box border border-base-300 bg-base-100"
+              >
+                <table class="table w-full text-sm">
+                  <tbody>
+                    <tr class="border-b border-base-200">
+                      <th
+                        scope="row"
+                        class="w-28 bg-base-200/50 font-semibold text-base-content/75 border-r border-base-200"
+                      >
+                        Nama
+                      </th>
+                      <td id="modal-name" class="font-medium">-</td>
+                    </tr>
+                    <tr class="border-b border-base-200">
+                      <th
+                        scope="row"
+                        class="bg-base-200/50 font-semibold text-base-content/75 border-r border-base-200"
+                      >
+                        Kategori
+                      </th>
+                      <td id="modal-category">-</td>
+                    </tr>
+                    <tr class="border-b border-base-200">
+                      <th
+                        scope="row"
+                        class="bg-base-200/50 font-semibold text-base-content/75 border-r border-base-200"
+                      >
+                        Jumlah
+                      </th>
+                      <td id="modal-number" class="font-semibold">-</td>
+                    </tr>
+                    <tr>
+                      <th
+                        scope="row"
+                        class="bg-base-200/50 font-semibold text-base-content/75 border-r border-base-200"
+                      >
+                        Lokasi
+                      </th>
+                      <td id="modal-location">-</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Condition Pills -->
+              <div class="space-y-2">
+                <div
+                  class="text-xs font-medium uppercase tracking-wider text-base-content/60"
+                >
+                  Kondisi
+                </div>
+                <div
+                  id="modal-condition"
+                  class="grid grid-cols-2 gap-2 text-xs sm:text-sm"
+                >
+                  <div
+                    class="rounded-field bg-success/10 border border-success/25 px-3 py-2 flex items-center justify-between gap-2"
+                  >
+                    <span class="text-base-content/80">Fungsional</span>
+                    <span
+                      id="modal-condition-functional"
+                      class="font-bold text-success"
+                    >
+                      0
+                    </span>
+                  </div>
+                  <div
+                    id="modal-condition-broken-box"
+                    class="rounded-field bg-base-200 border border-base-300 px-3 py-2 flex items-center justify-between gap-2"
+                  >
+                    <span class="text-base-content/70">Rusak</span>
+                    <span
+                      id="modal-condition-broken"
+                      class="font-bold text-base-content/70"
+                    >
+                      0
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Right Column: Report Form -->
+            <section
+              class="md:col-span-6 lg:col-span-7 md:border-l md:border-base-200 md:pl-6 lg:pl-8 pt-5 border-t border-base-200 md:pt-0 md:border-t-0 flex flex-col"
+            >
+              <div class="border-l-4 border-warning pl-3 mb-4 space-y-1">
+                <h4 class="text-base sm:text-lg font-bold tracking-tight">
+                  Laporkan masalah/kerusakan
+                </h4>
+                <p class="text-xs sm:text-sm text-base-content/70">
+                  Sampaikan kondisi atau kendala pada barang ini agar segera
+                  ditindaklanjuti tim sarpras.
+                </p>
+              </div>
+
+              <form
+                action="/report"
+                method="POST"
+                class="space-y-3 flex-1 flex flex-col"
+              >
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <fieldset class="fieldset p-0">
+                    <legend class="fieldset-legend text-xs font-semibold">
+                      Nama
+                    </legend>
+                    <select
+                      id="report-name-select"
+                      class="select w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
+                      disabled
+                    >
+                      <option id="report-name-option" value="" selected>
+                        -
+                      </option>
+                    </select>
+                    <input
+                      type="hidden"
+                      id="report-name-hidden"
+                      name="name"
+                      value=""
+                    />
+                  </fieldset>
+
+                  <fieldset class="fieldset p-0">
+                    <legend class="fieldset-legend text-xs font-semibold">
+                      Kategori
+                    </legend>
+                    <select
+                      id="report-category-select"
+                      class="select w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
+                      disabled
+                    >
+                      <option id="report-category-option" value="" selected>
+                        -
+                      </option>
+                    </select>
+                    <input
+                      type="hidden"
+                      id="report-category-hidden"
+                      name="category"
+                      value=""
+                    />
+                  </fieldset>
+                </div>
+
+                <fieldset class="fieldset p-0">
+                  <legend class="fieldset-legend text-xs font-semibold">
+                    Lokasi
+                  </legend>
+                  <select
+                    id="report-location-select"
+                    class="select w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
+                    disabled
+                  >
+                    <option id="report-location-option" value="" selected>
+                      -
+                    </option>
+                  </select>
+                  <input
+                    type="hidden"
+                    id="report-location-hidden"
+                    name="location"
+                    value=""
+                  />
+                </fieldset>
+
+                <fieldset class="fieldset p-0 flex-1">
+                  <legend class="fieldset-legend text-xs font-semibold">
+                    Rincian
+                  </legend>
+                  <textarea
+                    id="report-details"
+                    name="details"
+                    rows="4"
+                    class="textarea w-full min-h-28"
+                    placeholder="Rincikan permasalahan dengan barang ini ..."
+                    required
+                  ></textarea>
+                </fieldset>
+
+                <div class="pt-2 mt-auto">
+                  <button
+                    type="submit"
+                    class="btn btn-neutral w-full sm:w-auto sm:min-w-44"
+                  >
+                    Laporkan
+                  </button>
+                </div>
+              </form>
+            </section>
           </div>
         </div>
       </div>
 
-      <!-- Modal -->
-      <!-- py-10 pada outer class, plus max-h-full untuk membuat spacing pada modal -->
-      <dialog id="preview_modal" class="modal py-10">
-        <div
-          class="modal-box max-h-full max-w-lg border border-base-300 bg-base-100 text-base-content shadow-none"
-        >
-          <!-- Close Button -->
-          <form method="dialog">
-            <button
-              class="btn btn-sm btn-circle btn-ghost absolute top-3 right-3 shadow-none"
-              aria-label="Close modal"
-            >
-              ✕
-            </button>
-          </form>
-
-          <!-- Section 1: Description & 2-Col, 4-Row Table -->
-          <section class="mb-6">
-            <h3 class="mb-3 text-lg font-bold tracking-tight">Detail</h3>
-            <div
-              class="overflow-hidden rounded-box border border-base-300 shadow-none"
-            >
-              <table class="table w-full text-sm">
-                <tbody>
-                  <!-- Row 1: Merged 2 columns, zero padding, full-bleed object-cover image -->
-                  <tr class="border-b border-base-300">
-                    <td colspan="2" class="p-0">
-                      <img
-                        id="modal-img"
-                        src="https://picsum.photos/id/1015/600/850"
-                        alt="preview"
-                        class="block h-64 w-full object-cover"
-                      />
-                    </td>
-                  </tr>
-                  <!-- Row 2 -->
-                  <tr class="border-b border-base-300">
-                    <th
-                      class="w-1/3 bg-base-200 font-medium text-base-content/70"
-                    >
-                      Nama
-                    </th>
-                    <td id="modal-name">-</td>
-                  </tr>
-                  <!-- Row 3 -->
-                  <tr class="border-b border-base-300">
-                    <th class="bg-base-200 font-medium text-base-content/70">
-                      Kategori
-                    </th>
-                    <td id="modal-category">-</td>
-                  </tr>
-                  <!-- Row 4 -->
-                  <tr class="border-b border-base-300">
-                    <th class="bg-base-200 font-medium text-base-content/70">
-                      Jumlah
-                    </th>
-                    <td id="modal-number">-</td>
-                  </tr>
-                  <!-- Row 5 -->
-                  <tr class="border-b border-base-300">
-                    <th class="bg-base-200 font-medium text-base-content/70">
-                      Kondisi
-                    </th>
-                    <td id="modal-condition">
-                      <ul class="space-y-1">
-                        <li>
-                          fungsional:
-                          <span
-                            id="modal-condition-functional"
-                            class="font-bold"
-                            >12</span
-                          >
-                        </li>
-                        <li>
-                          Rusak:
-                          <span id="modal-condition-broken" class="font-bold"
-                            >0</span
-                          >
-                        </li>
-                      </ul>
-                    </td>
-                  </tr>
-                  <!-- Row 6 -->
-                  <tr>
-                    <th class="bg-base-200 font-medium text-base-content/70">
-                      Lokasi
-                    </th>
-                    <td id="modal-location">IMG-1015</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <div class="divider my-4"></div>
-
-          <!-- Section 2: Report & 3-Field Form -->
-          <section>
-            <h3 class="mb-3 text-lg font-bold tracking-tight">
-              Laporkan masalah/kerusakan
-            </h3>
-            <form action="/report" method="POST" class="space-y-1">
-              <fieldset class="fieldset">
-                <legend class="fieldset-legend text-xs font-semibold">
-                  Nama
-                </legend>
-                <select
-                  id="report-name-select"
-                  class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
-                  disabled
-                >
-                  <option id="report-name-option" value="Landscape" selected>
-                    Landscape
-                  </option>
-                </select>
-                <input
-                  type="hidden"
-                  id="report-name-hidden"
-                  name="name"
-                  value="Landscape"
-                />
-              </fieldset>
-
-              <fieldset class="fieldset">
-                <legend class="fieldset-legend text-xs font-semibold">
-                  Kategori
-                </legend>
-                <select
-                  id="report-category-select"
-                  class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
-                  disabled
-                >
-                  <option
-                    id="report-category-option"
-                    value="Landscape"
-                    selected
-                  >
-                    Landscape
-                  </option>
-                </select>
-                <input
-                  type="hidden"
-                  id="report-category-hidden"
-                  name="category"
-                  value="Landscape"
-                />
-              </fieldset>
-
-              <fieldset class="fieldset">
-                <legend class="fieldset-legend text-xs font-semibold">
-                  Lokasi
-                </legend>
-                <select
-                  id="report-location-select"
-                  class="select select-bordered w-full disabled:border-base-300 disabled:bg-base-200 disabled:text-base-content"
-                  disabled
-                >
-                  <option id="report-location-option" value="IMG-1015" selected>
-                    IMG-1015
-                  </option>
-                </select>
-                <input
-                  type="hidden"
-                  id="report-location-hidden"
-                  name="location"
-                  value="IMG-1015"
-                />
-              </fieldset>
-
-              <!-- Field 3: Textarea -->
-              <fieldset class="fieldset">
-                <legend class="fieldset-legend text-xs font-semibold">
-                  Rincian
-                </legend>
-                <textarea
-                  name="details"
-                  rows="3"
-                  class="textarea textarea-bordered w-full"
-                  placeholder="Rincikan permasalahan dengan barang ini ..."
-                  required
-                ></textarea>
-              </fieldset>
-
-              <div class="pt-2">
-                <button
-                  type="submit"
-                  class="btn btn-neutral w-full shadow-none"
-                >
-                  Laporkan
-                </button>
-              </div>
-            </form>
-          </section>
-        </div>
-
-        <!-- Clicking outside closes the modal -->
-        <form method="dialog" class="modal-backdrop">
-          <button>close</button>
-        </form>
-      </dialog>
-
-      <script></script>
-    </div>
+      <!-- Clicking outside closes the modal -->
+      <form method="dialog" class="modal-backdrop">
+        <button aria-label="Tutup modal">close</button>
+      </form>
+    </dialog>
 
     <script type="module" src="./peralatan-perlengkapan.js"></script>
   </body>

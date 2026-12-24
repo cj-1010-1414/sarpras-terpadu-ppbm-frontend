@@ -1,146 +1,951 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" data-theme="ppbm-light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>sarpras-terpadu-ppbm-frontend</title>
+    <script type="module" src="/src/mode.js"></script>
     <link href="/src/style.css" rel="stylesheet" />
   </head>
-  <body>
-    <div class="p-8 flex flex-col gap-10">
-      <h1 class="text-2xl font-bold">Program Kerja dan Kegiatan</h1>
+  <body class="bg-base-100 text-base-content min-h-screen">
+    <main>
+      <!-- PAGE HEADER -->
+      <section class="bg-base-200/60 border-b border-base-300">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 space-y-4"
+        >
+          <div class="breadcrumbs text-xs sm:text-sm text-base-content/70 p-0">
+            <ul>
+              <li>
+                <a href="/pages/home/" class="link link-hover">Depan</a>
+              </li>
+              <li class="font-medium text-base-content">
+                Program Kerja dan Kegiatan
+              </li>
+            </ul>
+          </div>
 
-      <div class="flex flex-col gap-3">
-        <h2 class="text-xl">Sambutan untuk Seluruh Santri dari Tim Sarpras</h2>
-        <p>
-          Dalam mengemban amanah dari guru, Syaikhina Muhammad Yahya Muidi,
-          untuk melayani seluruh jamaah santri PP. Baitul Mukhlasin, kami
-          memiliki motto <span class="italic">'elek siji, elek kabeh'</span>.
-        </p>
-        <p>
-          Jadi, kami senantiasa berusaha saling mendukung dan menguatkan, saling
-          melengkapi, dan saling asah-asih-asuh, sebagaimana yang telah
-          diajarkan Guru kita semua.
-        </p>
-        <p>
-          Bagi kami, jabatan adalah 'melayani' dan amanah yang harus
-          dipertanggung jawabkan kepada Syaikhina, bukan untuk gagah-gagahan,
-          bukan untuk mencari penghormatan. Dan kami tidak mungkin bekerja
-          sendirian.
-        </p>
-        <p>
-          Oleh karena itu, pertama, kami berterimakasih kepada seluruh jajaran
-          santri yang telah rela melapangkan rezeki dan waktunya untuk ikut
-          membantu mensukseskan program kerja dan kegiatan yang dikoordinir oleh
-          Bidang Sarpras.
-        </p>
-        <p>
-          Dan kami terus mengajak seluruh jajaran santri untuk bersemangat
-          berkhidmat kepada Guru, demi terlaksananya visi dan misi Pondok
-          Pesantren Baitul Mukhlasin.
-        </p>
-        <p>
-          Tidak ada aku siapa, kamu siapa. Kita semua adalah santri yang
-          mengabdikan hidup kepada Guru untuk menjadi rahmat bagi semesta alam.
-        </p>
-        <p>
-          Terakhir, teriring doa dari kami, semoga senantiasa diberikan
-          kemudahan, kelonggaran, dan kelancaran dalam berkhidmat kepada Guru.
-          Aamin ya robbal alamin.
-        </p>
-      </div>
-
-      <div class="flex flex-col gap-2">
-        <h2 class="text-xl">Program Kerja</h2>
-        <div class="overflow-x-auto shadow-none">
-          <table class="table border border-base-300 shadow-none">
-            <thead>
-              <tr class="bg-base-200">
-                <th class="border border-base-300 w-16 text-center">#</th>
-                <th class="border border-base-300">Uraian Kegiatan</th>
-                <th class="border border-base-300">Sifat</th>
-                <th class="border border-base-300">Skala</th>
-                <th class="border border-base-300">Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">1</th>
-                <td class="border border-base-300">
-                  Kebersihan dan perawatan halaman berupa potong rumput
-                </td>
-                <td class="border border-base-300">Rutin</td>
-                <td class="border border-base-300">Mingguan</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">2</th>
-                <td class="border border-base-300">
-                  Perawatan pengecatan, atau perbaikan bangunan yang ada di
-                  Baitul Mukhlasin atau Baiturrohmah
-                </td>
-                <td class="border border-base-300">Kondisional</td>
-                <td class="border border-base-300">-</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">3</th>
-                <td class="border border-base-300">
-                  Perawatan instalasi listrik dan air
-                </td>
-                <td class="border border-base-300">Kondisional</td>
-                <td class="border border-base-300">-</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">4</th>
-                <td class="border border-base-300">
-                  Pemeliharaan genset listrik
-                </td>
-                <td class="border border-base-300">Berjangka</td>
-                <td class="border border-base-300">Triwulan</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">5</th>
-                <td class="border border-base-300">
-                  Membuat daftar dan administrasi inventaris ruang dan barang di
-                  Baitul Mukhlasin atau di luar Baitul Mukhlasin
-                </td>
-                <td class="border border-base-300">Kontinu</td>
-                <td class="border border-base-300">Sewaktu-waktu</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">6</th>
-                <td class="border border-base-300">
-                  Melaporkan keadaan barang kepada pengurus
-                </td>
-                <td class="border border-base-300">Berjangka</td>
-                <td class="border border-base-300">Tahunan</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">7</th>
-                <td class="border border-base-300">
-                  Perawatan kebersihan toilet
-                </td>
-                <td class="border border-base-300">Berjangka</td>
-                <td class="border border-base-300">Bulanan</td>
-                <td class="border border-base-300">Berjalan</td>
-              </tr>
-              <tr>
-                <th class="border border-base-300 text-center font-mono">8</th>
-                <td class="border border-base-300">Pembangunan gudang baru</td>
-                <td class="border border-base-300">-</td>
-                <td class="border border-base-300">-</td>
-                <td class="border border-base-300">Wacana</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="border-l-4 border-primary pl-4 space-y-2 max-w-3xl">
+            <h1
+              class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-base-content"
+            >
+              Program Kerja dan Kegiatan
+            </h1>
+            <p
+              class="text-sm sm:text-base leading-relaxed text-base-content/75"
+            >
+              Sambutan dan daftar program kerja Bidang Sarana dan Prasarana
+              Pondok Pesantren Baitul Mukhlasin Malang.
+            </p>
+          </div>
         </div>
+      </section>
+
+      <!-- MAIN CONTENT -->
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 space-y-12 lg:space-y-16"
+      >
+        <!-- SAMBUTAN SECTION -->
+        <section
+          id="sambutan"
+          class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start scroll-mt-24"
+        >
+          <!-- Left Rail: Motto, Summary Counts & Jump Links -->
+          <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-24">
+            <!-- Motto Highlight Card -->
+            <div
+              class="rounded-box bg-primary/5 border border-primary/20 border-l-4 border-l-accent p-5 sm:p-6 space-y-2.5"
+            >
+              <div
+                class="text-xs font-semibold uppercase tracking-wider text-primary"
+              >
+                Motto Tim Sarpras
+              </div>
+              <blockquote
+                class="text-xl sm:text-2xl font-extrabold italic tracking-tight text-base-content"
+              >
+                “elek siji, elek kabeh”
+              </blockquote>
+              <p
+                class="text-xs sm:text-sm text-base-content/70 leading-relaxed"
+              >
+                Amanah dari guru, Syaikhina Muhammad Yahya Muidi, untuk saling
+                mendukung, menguatkan, dan melayani seluruh jamaah santri.
+              </p>
+            </div>
+
+            <!-- Program Summary Counts (from table data) -->
+            <div
+              class="rounded-box bg-base-200/60 border border-base-300 p-4 sm:p-5 space-y-3"
+            >
+              <div
+                class="text-xs font-semibold uppercase tracking-wider text-base-content/65"
+              >
+                Ringkasan Program Kerja
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-center">
+                <div
+                  class="rounded-field bg-base-100 border border-base-300 px-2 py-2.5"
+                >
+                  <div
+                    class="text-lg sm:text-xl font-extrabold font-mono text-base-content"
+                  >
+                    8
+                  </div>
+                  <div class="text-[11px] font-medium text-base-content/65">
+                    Total
+                  </div>
+                </div>
+                <div
+                  class="rounded-field bg-success/10 border border-success/25 px-2 py-2.5"
+                >
+                  <div
+                    class="text-lg sm:text-xl font-extrabold font-mono text-success"
+                  >
+                    7
+                  </div>
+                  <div class="text-[11px] font-medium text-base-content/75">
+                    Berjalan
+                  </div>
+                </div>
+                <div
+                  class="rounded-field bg-info/10 border border-info/25 px-2 py-2.5"
+                >
+                  <div
+                    class="text-lg sm:text-xl font-extrabold font-mono text-info"
+                  >
+                    1
+                  </div>
+                  <div class="text-[11px] font-medium text-base-content/75">
+                    Wacana
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Anchor Navigation (Tablet & Desktop) -->
+            <div class="hidden lg:flex flex-col gap-1.5 px-1">
+              <span
+                class="text-xs font-semibold uppercase tracking-wider text-base-content/55 mb-1"
+              >
+                Navigasi Halaman
+              </span>
+              <a
+                href="#sambutan"
+                class="btn btn-sm btn-ghost justify-start text-primary font-medium"
+              >
+                Sambutan Tim Sarpras
+              </a>
+              <a
+                href="#program-kerja"
+                class="btn btn-sm btn-ghost justify-start text-base-content/75 hover:text-primary font-medium"
+              >
+                Daftar Program Kerja
+              </a>
+            </div>
+          </aside>
+
+          <!-- Right Column: Sambutan Letter -->
+          <article
+            class="lg:col-span-8 rounded-box bg-base-100 border border-base-300 p-6 sm:p-8 lg:p-10 shadow-xs space-y-6"
+          >
+            <header class="border-l-4 border-primary pl-4 space-y-1">
+              <div
+                class="text-xs font-semibold uppercase tracking-wider text-primary"
+              >
+                Sambutan
+              </div>
+              <h2
+                class="text-xl sm:text-2xl font-bold tracking-tight text-base-content"
+              >
+                Sambutan untuk Seluruh Santri dari Tim Sarpras
+              </h2>
+            </header>
+
+            <div
+              class="space-y-4 text-sm sm:text-base leading-relaxed sm:leading-7 text-base-content/85 max-w-prose"
+            >
+              <p>
+                Dalam mengemban amanah dari guru, Syaikhina Muhammad Yahya
+                Muidi, untuk melayani seluruh jamaah santri PP. Baitul
+                Mukhlasin, kami memiliki motto
+                <span class="italic font-semibold text-base-content">
+                  'elek siji, elek kabeh'
+                </span>
+                .
+              </p>
+              <p>
+                Jadi, kami senantiasa berusaha saling mendukung dan menguatkan,
+                saling melengkapi, dan saling asah-asih-asuh, sebagaimana yang
+                telah diajarkan Guru kita semua.
+              </p>
+              <p>
+                Bagi kami, jabatan adalah 'melayani' dan amanah yang harus
+                dipertanggung jawabkan kepada Syaikhina, bukan untuk
+                gagah-gagahan, bukan untuk mencari penghormatan. Dan kami tidak
+                mungkin bekerja sendirian.
+              </p>
+              <p>
+                Oleh karena itu, pertama, kami berterimakasih kepada seluruh
+                jajaran santri yang telah rela melapangkan rezeki dan waktunya
+                untuk ikut membantu mensukseskan program kerja dan kegiatan yang
+                dikoordinir oleh Bidang Sarpras.
+              </p>
+              <p>
+                Dan kami terus mengajak seluruh jajaran santri untuk bersemangat
+                berkhidmat kepada Guru, demi terlaksananya visi dan misi Pondok
+                Pesantren Baitul Mukhlasin.
+              </p>
+              <p>
+                Tidak ada aku siapa, kamu siapa. Kita semua adalah santri yang
+                mengabdikan hidup kepada Guru untuk menjadi rahmat bagi semesta
+                alam.
+              </p>
+              <p>
+                Terakhir, teriring doa dari kami, semoga senantiasa diberikan
+                kemudahan, kelonggaran, dan kelancaran dalam berkhidmat kepada
+                Guru. Aamin ya robbal alamin.
+              </p>
+            </div>
+
+            <footer
+              class="pt-5 border-t border-base-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm"
+            >
+              <span class="font-semibold text-base-content">
+                — Tim Sarpras PP. Baitul Mukhlasin
+              </span>
+              <a
+                href="#program-kerja"
+                class="link link-primary font-medium lg:hidden"
+              >
+                Lihat daftar program kerja ↓
+              </a>
+            </footer>
+          </article>
+        </section>
+
+        <!-- PROGRAM KERJA SECTION -->
+        <section
+          id="program-kerja"
+          class="space-y-6 pt-8 lg:pt-10 border-t border-base-300 scroll-mt-24"
+        >
+          <div
+            class="flex flex-col sm:flex-row sm:items-end justify-between gap-4"
+          >
+            <div class="border-l-4 border-secondary pl-4 space-y-1">
+              <h2
+                class="text-2xl sm:text-3xl font-bold tracking-tight text-base-content"
+              >
+                Program Kerja
+              </h2>
+              <p class="text-sm sm:text-base text-base-content/70">
+                Daftar kegiatan rutin, berjangka, kontinu, kondisional, maupun
+                wacana pembangunan.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <span
+                class="badge badge-soft badge-success badge-sm font-semibold"
+              >
+                7 Berjalan
+              </span>
+              <span class="badge badge-soft badge-info badge-sm font-semibold">
+                1 Wacana
+              </span>
+            </div>
+          </div>
+
+          <!-- MOBILE CARD LIST (< md) -->
+          <ul class="space-y-3 md:hidden">
+            <!-- Item 1 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #1
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Kebersihan dan perawatan halaman berupa potong rumput
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-primary badge-xs font-medium"
+                  >
+                    Rutin
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="font-medium text-base-content">Mingguan</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 2 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #2
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Perawatan pengecatan, atau perbaikan bangunan yang ada di Baitul
+                Mukhlasin atau Baiturrohmah
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs font-medium"
+                  >
+                    Kondisional
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="text-base-content/45">—</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 3 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #3
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Perawatan instalasi listrik dan air
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-neutral badge-xs font-medium"
+                  >
+                    Kondisional
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="text-base-content/45">—</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 4 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #4
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Pemeliharaan genset listrik
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-secondary badge-xs font-medium"
+                  >
+                    Berjangka
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="font-medium text-base-content">Triwulan</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 5 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #5
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Membuat daftar dan administrasi inventaris ruang dan barang di
+                Baitul Mukhlasin atau di luar Baitul Mukhlasin
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-accent badge-xs font-medium"
+                  >
+                    Kontinu
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="font-medium text-base-content">
+                    Sewaktu-waktu
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 6 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #6
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Melaporkan keadaan barang kepada pengurus
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-secondary badge-xs font-medium"
+                  >
+                    Berjangka
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="font-medium text-base-content">Tahunan</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 7 -->
+            <li
+              class="rounded-box bg-base-100 border border-base-300 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #7
+                </span>
+                <span
+                  class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-success"
+                    aria-hidden="true"
+                  ></span>
+                  Berjalan
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Perawatan kebersihan toilet
+              </p>
+              <div
+                class="pt-3 border-t border-base-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span
+                    class="badge badge-soft badge-secondary badge-xs font-medium"
+                  >
+                    Berjangka
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="font-medium text-base-content">Bulanan</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 8 (Wacana) -->
+            <li
+              class="rounded-box bg-info/5 border border-info/30 p-4 space-y-3 shadow-xs"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <span
+                  class="badge badge-soft badge-neutral badge-sm font-mono font-bold shrink-0"
+                >
+                  #8
+                </span>
+                <span
+                  class="badge badge-soft badge-info badge-sm font-semibold gap-1.5"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-info"
+                    aria-hidden="true"
+                  ></span>
+                  Wacana
+                </span>
+              </div>
+              <p class="text-sm font-medium leading-relaxed text-base-content">
+                Pembangunan gudang baru
+              </p>
+              <div
+                class="pt-3 border-t border-base-300/70 flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Sifat:</span>
+                  <span class="text-base-content/45">—</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-base-content/60">Skala:</span>
+                  <span class="text-base-content/45">—</span>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <!-- TABLET & DESKTOP TABLE (>= md) -->
+          <div
+            class="hidden md:block overflow-x-auto rounded-box border border-base-300 bg-base-100 shadow-xs"
+          >
+            <table class="table w-full">
+              <thead>
+                <tr
+                  class="bg-base-200/80 text-base-content/80 text-xs uppercase tracking-wider border-b border-base-300"
+                >
+                  <th
+                    scope="col"
+                    class="w-14 text-center py-3.5 border-r border-base-200"
+                  >
+                    #
+                  </th>
+                  <th scope="col" class="py-3.5 border-r border-base-200">
+                    Uraian Kegiatan
+                  </th>
+                  <th
+                    scope="col"
+                    class="w-36 text-center py-3.5 border-r border-base-200"
+                  >
+                    Sifat
+                  </th>
+                  <th
+                    scope="col"
+                    class="w-40 text-center py-3.5 border-r border-base-200"
+                  >
+                    Skala
+                  </th>
+                  <th scope="col" class="w-36 text-center py-3.5">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-base-200 text-sm lg:text-[15px]">
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    1
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Kebersihan dan perawatan halaman berupa potong rumput
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-primary badge-sm font-medium"
+                    >
+                      Rutin
+                    </span>
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap text-base-content/80 border-r border-base-200"
+                  >
+                    Mingguan
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    2
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Perawatan pengecatan, atau perbaikan bangunan yang ada di
+                    Baitul Mukhlasin atau Baiturrohmah
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-neutral badge-sm font-medium"
+                    >
+                      Kondisional
+                    </span>
+                  </td>
+                  <td
+                    class="text-center text-base-content/40 border-r border-base-200"
+                  >
+                    —
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    3
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Perawatan instalasi listrik dan air
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-neutral badge-sm font-medium"
+                    >
+                      Kondisional
+                    </span>
+                  </td>
+                  <td
+                    class="text-center text-base-content/40 border-r border-base-200"
+                  >
+                    —
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    4
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Pemeliharaan genset listrik
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-secondary badge-sm font-medium"
+                    >
+                      Berjangka
+                    </span>
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap text-base-content/80 border-r border-base-200"
+                  >
+                    Triwulan
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    5
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Membuat daftar dan administrasi inventaris ruang dan barang
+                    di Baitul Mukhlasin atau di luar Baitul Mukhlasin
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-accent badge-sm font-medium"
+                    >
+                      Kontinu
+                    </span>
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap text-base-content/80 border-r border-base-200"
+                  >
+                    Sewaktu-waktu
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    6
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Melaporkan keadaan barang kepada pengurus
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-secondary badge-sm font-medium"
+                    >
+                      Berjangka
+                    </span>
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap text-base-content/80 border-r border-base-200"
+                  >
+                    Tahunan
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-base-200/40 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    7
+                  </th>
+                  <td class="py-4 leading-relaxed border-r border-base-200">
+                    Perawatan kebersihan toilet
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap border-r border-base-200"
+                  >
+                    <span
+                      class="badge badge-soft badge-secondary badge-sm font-medium"
+                    >
+                      Berjangka
+                    </span>
+                  </td>
+                  <td
+                    class="text-center whitespace-nowrap text-base-content/80 border-r border-base-200"
+                  >
+                    Bulanan
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-success badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-success"
+                        aria-hidden="true"
+                      ></span>
+                      Berjalan
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="bg-info/5 hover:bg-info/10 transition-colors">
+                  <th
+                    scope="row"
+                    class="text-center font-mono font-semibold text-base-content/60 border-r border-base-200"
+                  >
+                    8
+                  </th>
+                  <td
+                    class="py-4 leading-relaxed border-r border-base-200 font-medium"
+                  >
+                    Pembangunan gudang baru
+                  </td>
+                  <td
+                    class="text-center text-base-content/40 border-r border-base-200"
+                  >
+                    —
+                  </td>
+                  <td
+                    class="text-center text-base-content/40 border-r border-base-200"
+                  >
+                    —
+                  </td>
+                  <td class="text-center whitespace-nowrap">
+                    <span
+                      class="badge badge-soft badge-info badge-sm font-semibold gap-1.5"
+                    >
+                      <span
+                        class="size-1.5 rounded-full bg-info"
+                        aria-hidden="true"
+                      ></span>
+                      Wacana
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- RELATED LINKS CALLOUT -->
+        <section
+          class="rounded-box bg-base-200 border border-base-300 px-5 py-5 sm:px-7 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        >
+          <p class="text-sm sm:text-base text-base-content/80">
+            Ingin melihat dokumentasi pelaksanaannya atau mengenal susunan tim
+            di lapangan?
+          </p>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="/pages/blog-kerja-bakti/"
+              class="btn btn-soft btn-primary btn-sm sm:btn-md"
+            >
+              Blog Kerja Bakti
+            </a>
+            <a
+              href="/pages/struktur-kepengurusan/"
+              class="btn btn-ghost btn-sm sm:btn-md text-primary"
+            >
+              Struktur Kepengurusan
+            </a>
+          </div>
+        </section>
       </div>
-    </div>
+    </main>
   </body>
 </html>

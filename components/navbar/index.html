@@ -15,7 +15,7 @@
     >
       <div class="navbar max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-16 gap-2">
         <!-- START: Logo & Brand -->
-        <div class="navbar-start gap-2 w-auto lg:w-1/4 shrink-0">
+        <div class="navbar-start gap-2 w-auto shrink-0">
           <a
             href="/pages/home/"
             class="flex items-center gap-2.5 rounded-field px-1 py-1 hover:bg-base-200 transition-colors"
@@ -41,7 +41,7 @@
         <!-- CENTER: Desktop Navigation (>= lg) -->
         <nav
           aria-label="Navigasi utama"
-          class="navbar-center hidden lg:flex items-center gap-1"
+          class="navbar-center hidden lg:flex flex-1 justify-center items-center gap-1"
         >
           <a href="/pages/home/" class="btn btn-ghost btn-sm font-medium">
             Depan
@@ -144,8 +144,10 @@
           </div>
         </nav>
 
-        <!-- END: Theme Choice, Notifications, Profile / Mobile Menu -->
-        <div class="navbar-end gap-1 flex-1 lg:flex-none lg:w-1/4 justify-end">
+        <!-- END: Theme Choice, Notifications, Masuk, Profile / Mobile Menu -->
+        <div
+          class="navbar-end gap-1 sm:gap-1.5 flex-1 lg:flex-none w-auto justify-end shrink-0"
+        >
           <!-- Theme Selector Dropdown (Light / Dark) -->
           <div class="dropdown dropdown-end">
             <div
@@ -312,6 +314,40 @@
             </div>
           </label>
 
+          <!-- Desktop Internal Login Link (>= lg) -->
+          <a
+            href="/pages/masuk/"
+            title="Khusus pengurus internal Sarpras Pusat"
+            aria-label="Masuk, khusus pengurus internal Sarpras Pusat"
+            class="hidden lg:inline-flex items-center gap-2 rounded-field border border-primary/30 bg-primary/5 px-3 py-1.5 hover:bg-primary/10 hover:border-primary/60 transition-colors focus-visible:outline-2 focus-visible:outline-primary shrink-0 ml-1"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 text-primary shrink-0"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"
+              />
+            </svg>
+            <span class="flex flex-col leading-none text-left">
+              <span class="text-xs font-bold text-primary whitespace-nowrap">
+                Masuk
+              </span>
+              <span
+                class="text-[10px] font-medium text-base-content/65 whitespace-nowrap mt-0.5"
+              >
+                Pengurus Internal
+              </span>
+            </span>
+          </a>
+
           <!-- Desktop Profile Dropdown (>= lg) -->
           <div class="dropdown dropdown-end hidden lg:block ml-1">
             <div
@@ -460,6 +496,48 @@
               <a href="/pages/tentang/">Tentang Situs Ini</a>
             </li>
           </ul>
+
+          <!-- Internal Functionary Access Link -->
+          <div class="px-4 py-3 border-t border-base-200 bg-base-100">
+            <a
+              href="/pages/masuk/"
+              aria-label="Masuk, khusus pengurus internal Sarpras Pusat"
+              class="flex items-start gap-3 rounded-box border border-primary/25 bg-primary/5 p-3 hover:bg-primary/10 hover:border-primary/50 transition-colors focus-visible:outline-2 focus-visible:outline-primary"
+            >
+              <span
+                class="inline-flex items-center justify-center size-8 rounded-field bg-primary/15 text-primary shrink-0 mt-0.5"
+                aria-hidden="true"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="size-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"
+                  />
+                </svg>
+              </span>
+              <div class="min-w-0 flex-1 space-y-0.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-bold text-primary">Masuk</span>
+                  <span
+                    class="badge badge-soft badge-primary badge-xs font-semibold"
+                  >
+                    Internal
+                  </span>
+                </div>
+                <p class="text-[11px] leading-snug text-base-content/70">
+                  Khusus pengurus internal Sarpras Pusat.
+                </p>
+              </div>
+            </a>
+          </div>
 
           <!-- Drawer Footer: Theme Toggle -->
           <div class="p-4 border-t border-base-200 bg-base-200/60">

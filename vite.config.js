@@ -37,11 +37,17 @@ export default defineConfig({
       "pages/lapor-kritik-saran/index.html",
     ),
     tentang: resolve(import.meta.dirname, "pages/tentang/index.html"),
+
+    // authentication
     daftar: resolve(import.meta.dirname, "pages/daftar/index.html"),
     masuk: resolve(import.meta.dirname, "pages/masuk/index.html"),
     ubahPassword: resolve(
       import.meta.dirname,
       "pages/ubah-password/index.html",
+    ),
+    lupaPassword: resolve(
+      import.meta.dirname,
+      "pages/lupa-password/index.html",
     ),
 
     // components

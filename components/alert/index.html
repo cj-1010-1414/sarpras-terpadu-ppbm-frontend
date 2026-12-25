@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id" data-theme="ppbm-light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sarpras-terpadu-ppbm-frontend</title>
+    <script type="module" src="/src/mode.js"></script>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+    <!-- Error Alert -->
+    <div
+      role="alert"
+      aria-live="assertive"
+      class="rounded-field bg-error/10 border border-error/25 px-3.5 py-2.5 flex items-start gap-2.5 text-xs sm:text-sm text-base-content/85"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="size-4 text-error shrink-0 mt-0.5"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="2"
+        aria-hidden="true"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"
+        />
+      </svg>
+      <p class="leading-relaxed">
+        Nomor telepon atau kata sandi salah. Silakan periksa kembali dan coba
+        lagi.
+      </p>
+    </div>
+  </body>
+</html>
